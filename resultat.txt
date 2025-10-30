@@ -1,0 +1,3 @@
+Försök: 6, Rätt nummer: 75
+Försök: 11, Rätt nummer: 15
+Försök: 15, Rätt nummer: 91
